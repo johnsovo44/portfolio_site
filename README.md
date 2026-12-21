@@ -1,6 +1,6 @@
 # Vonn's Data Analytics Portfolio
 
-This static portfolio introduces Vonn's approach to data analysis, from cleaning and exploring datasets to presenting findings through charts and dashboards. The homepage lists current skills and tools Vonn is learning, including pandas and Power BI.
+This static portfolio is meant to showcase my ability to use AI to develop a project. It also introduces my approach to data analysis, from cleaning and exploring datasets to presenting findings through charts and dashboards. The homepage lists current skills and tools Vonn is learning.
 
 The site is a work in progress. The four project cards display “Coming Soon,” and the contact links still use placeholder destinations.
 
