@@ -1,0 +1,76 @@
+:root {
+    --portfolio-ink: #15243a;
+    --portfolio-blue: #254a9b;
+    --portfolio-blue-dark: #193773;
+    --portfolio-border: #d9e3f3;
+    --portfolio-tint: #edf3ff;
+}
+
+body {
+    font-family: "Geist", system-ui, sans-serif;
+    color: var(--portfolio-ink);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.portfolio-header {
+    background: var(--portfolio-ink);
+}
+
+.navbar {
+    --bs-navbar-color: #dbe6f8;
+    --bs-navbar-hover-color: #fff;
+}
+
+.nav-link:hover,
+.navbar-brand:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+.btn {
+    --bs-btn-border-radius: 0.55rem;
+    --bs-btn-font-weight: 600;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--portfolio-blue);
+    --bs-btn-border-color: #779bf0;
+    --bs-btn-hover-bg: var(--portfolio-blue-dark);
+    --bs-btn-hover-border-color: #abc1ff;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--portfolio-blue);
+    --bs-btn-border-color: var(--portfolio-blue);
+    --bs-btn-hover-bg: var(--portfolio-blue-dark);
+    --bs-btn-hover-border-color: var(--portfolio-blue-dark);
+}
+
+.card {
+    --bs-card-border-radius: 0.85rem;
+    --bs-card-border-color: var(--portfolio-border);
+}
+
+.skill-list li {
+    padding: 0.2rem 0.65rem;
+    border: 1px solid var(--portfolio-border);
+    border-radius: 2rem;
+    background: var(--portfolio-tint);
+    font-size: 0.875rem;
+}
+
+/* A two-color ring stays visible on both light and dark backgrounds. */
+.nav-link:focus-visible,
+.navbar-brand:focus-visible,
+.btn:focus-visible,
+.article-summary:focus-visible,
+.navbar-toggler:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 6px var(--portfolio-blue);
+}
+
+.article-summary {
+    cursor: pointer;
+}

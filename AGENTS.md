@@ -1,0 +1,23 @@
+# Repository Guidelines
+
+## Project Structure
+
+- `index.html` contains the single-page portfolio, including the navigation, About, Skills, Projects, and Contact sections. Its inline JavaScript populates the project grid from an HTML template.
+- `css/style.css` contains the site theme, Bootstrap overrides, and keyboard focus styles. Put local images in `images/` and reference them with relative paths.
+- Bootstrap and Google Fonts load from external services. The project has no package manifest, build configuration, or automated test suite.
+
+## Local Development
+
+Open `index.html` directly in a browser. To preview over HTTP, run `python -m http.server 8000` from the repository root if Python is installed, then open `http://localhost:8000`. No dependency installation or build step is required. Use an internet connection to verify CDN-hosted styles, fonts, and the navbar script.
+
+## Coding Style
+
+Use four spaces for indentation in HTML, CSS, and JavaScript. Keep markup semantic and preserve the heading hierarchy. Use kebab-case for custom classes and element IDs, such as `skill-list` and `project-grid`, and camelCase for JavaScript variables, such as `projectTitles`. Reuse Bootstrap grid and utility classes for layout. Keep custom styles in `css/style.css` and update the project template and title list when changing the project grid. No formatter or linter is configured.
+
+## Testing
+
+Check changed pages at phone, tablet, and desktop widths. Verify that navigation and action buttons reach their sections, the mobile menu opens and closes, and project cards render without horizontal overflow. Tab through interactive elements to check visible focus. For asset or script changes, check the browser console and network panel for errors.
+
+## Commits and Pull Requests
+
+This checkout has no Git history to establish a commit convention. Use short, imperative subjects such as `Update portfolio project cards`. In pull requests, summarize what changed and how you verified it, link the relevant issue when applicable, and include screenshots for visible layout changes.
