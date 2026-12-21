@@ -1,3 +1,4 @@
+/* Change a color here to update every place that uses it on either page. */
 :root {
     --portfolio-ink: #15243a;
     --portfolio-blue: #254a9b;
@@ -10,6 +11,8 @@ body {
     font-family: "Geist", system-ui, sans-serif;
     color: var(--portfolio-ink);
     line-height: 1.6;
+
+    /* Let long words break across lines instead of widening the page. */
     overflow-wrap: anywhere;
 }
 
@@ -17,6 +20,7 @@ body {
     background: var(--portfolio-ink);
 }
 
+/* Bootstrap reads these settings from the menu, buttons, and cards below. */
 .navbar {
     --bs-navbar-color: #dbe6f8;
     --bs-navbar-hover-color: #fff;
@@ -60,7 +64,7 @@ body {
     font-size: 0.875rem;
 }
 
-/* A two-color ring stays visible on both light and dark backgrounds. */
+/* Show keyboard users where they are. One of the two rings stands out on either background. */
 .nav-link:focus-visible,
 .navbar-brand:focus-visible,
 .btn:focus-visible,

@@ -7,8 +7,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous"
+    >
+    <!-- Load our styles last so they can override Bootstrap defaults. -->
     <link href="../css/style.css" rel="stylesheet">
+    <!-- Both scripts wait for the page markup. The article list must load before reading.js uses it. -->
     <script src="articles.js" defer></script>
     <script src="reading.js" defer></script>
 </head>
@@ -28,6 +35,7 @@
     <main class="container flex-grow-1 py-4 py-lg-5">
         <section class="rounded-3 border bg-body p-4 mb-4" aria-labelledby="recently-read-heading">
             <h2 id="recently-read-heading" class="h4 mb-2">Recently Read</h2>
+            <!-- The status role lets screen readers announce a new title without moving the reader. -->
             <p id="recently-read" class="mb-0" role="status">No articles opened yet.</p>
         </section>
 
@@ -35,6 +43,7 @@
             <h2 id="article-list-heading" class="h4 mb-3">Fictional Articles</h2>
             <div id="article-list" class="d-grid gap-3"></div>
             <noscript>Enable JavaScript to view the articles and track your reading.</noscript>
+            <!-- Each copy lets readers open or close a story by selecting its title. -->
             <template id="article-card">
                 <details class="card p-4">
                     <summary class="article-summary fw-semibold"></summary>

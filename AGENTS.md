@@ -16,7 +16,7 @@ Use four spaces for indentation in HTML, CSS, and JavaScript. Keep markup semant
 
 For conventions not covered here, consult the relevant language guide in [Awesome Guidelines](https://github.com/Kristories/awesome-guidelines). Write short comments that explain what a block accomplishes and why in terms a beginner can understand. Avoid repeating obvious steps.
 
-When asked for a [house-style](.agents/skills/house-style/SKILL.md) pass, inspect and edit only the named files. Ask for paths if none are given. Preserve behavior and skip changes that require checking other files.
+When asked for a [house-style-local](.agents/skills/house-style-local/SKILL.md) pass, inspect and edit only the named files. Ask for paths if none are given. Preserve behavior, Bootstrap CDN versions and integrity hashes, direct browser loading without a build step, and IDs used by navigation or scripts. Leave protected sections untouched. Skip and report changes that require checking other files.
 
 ## Testing
 

@@ -31,13 +31,13 @@ An internet connection is needed to load Bootstrap 5.3.9 from jsDelivr and the G
 
 Follow the [repository guidelines](AGENTS.md) for formatting and naming. Write comments that help someone new to the language understand why the code works the way it does.
 
-The repository includes a [house-style skill](.agents/skills/house-style/SKILL.md) for adding beginner-friendly comments and applying language conventions. In Codex, select `$house-style` and list the files to edit. In clients that support slash shortcuts, try the following request.
+The repository includes a [house-style-local skill](.agents/skills/house-style-local/SKILL.md) for adding beginner-friendly comments and applying language conventions. In Codex, select `$house-style-local` and list the files to edit. In clients that support slash shortcuts, try the following request.
 
 ```text
-/house-style index.html css/style.css
+/house-style-local index.html css/style.css
 ```
 
-Only the listed files are in scope. You can also follow the linked instructions manually.
+Only the listed files are in scope. The skill preserves pinned dependencies, platform compatibility, and protected code. You can name extra sections to leave untouched in your request.
 
 ## Check changes
 

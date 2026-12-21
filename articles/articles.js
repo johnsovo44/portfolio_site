@@ -1,4 +1,5 @@
-// Keep IDs stable when editing articles and use a new ID for each replacement.
+// The browser remembers the last story by its ID, so you can change the title.
+// Keep the ID when editing a story. Give a different story a new ID.
 const articles = [
     {
         id: 'spreadsheet-cleanup',

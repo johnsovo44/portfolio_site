@@ -1,42 +1,3 @@
-
-<!-- HTML & Structure
-[x] Create an index.html file using HTML5 semantic structure.
-[x] Include a navigation area, main content, at least four sections, and a footer.
-[x] Use appropriate headings (h1, h2, etc.) in a logical hierarchy.
-[x] Provide a meaningful page title and viewport meta tag.
-
-Bootstrap
-[x] Add Bootstrap to the webpage correctly.
-[x] Build a navigation bar using Bootstrap's navbar component.
-[x] Use at least one Bootstrap container.
-[x] Use Bootstrap rows and columns to create a responsive layout.
-[x] Build at least four project cards using Bootstrap card components.
-[x] Use at least two Bootstrap button styles.
-[x] Use at least three Bootstrap utility classes for spacing, colors, or alignment.
-
-Content
-[x] Write a professional introduction about Vonn (A Data Analyst).
-[x] Include at least six technical skills.
-[x] Create four project cards labeled Coming Soon.
-[x] Add GitHub, LinkedIn, and email contact methods. For now they can be placeholder links.
-[x] Distinguish current skills from technologies you're still learning.
-
-CSS & Responsive Design
-[x] Create and link a separate style.css file.
-[x] Customize at least three Bootstrap default styles.
-[x] Check the layout at desktop, tablet, and phone widths.
-[x] Ensure text is readable and there is no horizontal overflow.
-[x] Ensure links and buttons have visible hover and keyboard-focus states.
-
-GitHub & Delivery
-[ ] Create a GitHub repository for the project.
-[ ] Add a README explaining the website and technologies used.
-[ ] Commit your HTML, CSS, and any necessary assets.
-[ ] Publish the portfolio using GitHub Pages.
-[ ] Open the live URL and confirm all working links and assets load.
-
--->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -46,18 +7,39 @@ GitHub & Delivery
     <title>Vonn's Portfolio | About, Skills, Projects, and Contact</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap"
+        rel="stylesheet"
+    >
     <!-- Load Bootstrap's ready-made styles for the layout, buttons, and cards. -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous"
+    >
+    <!-- Load our styles last so they can override Bootstrap defaults. -->
     <link href="css/style.css" rel="stylesheet">
 </head>
 <body id="top" class="d-flex min-vh-100 flex-column bg-body-tertiary">
     <header class="portfolio-header text-white">
         <!-- On narrow screens, a menu button shows or hides the navigation links. -->
-        <nav class="navbar navbar-expand-md border-bottom border-secondary" data-bs-theme="dark" aria-label="Portfolio navigation">
+        <nav
+            class="navbar navbar-expand-md border-bottom border-secondary"
+            data-bs-theme="dark"
+            aria-label="Portfolio navigation"
+        >
             <div class="container py-2">
                 <a class="navbar-brand fw-semibold" href="#top">Vonn's Portfolio</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolio-navigation" aria-controls="portfolio-navigation" aria-expanded="false" aria-label="Toggle navigation">
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#portfolio-navigation"
+                    aria-controls="portfolio-navigation"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="portfolio-navigation">
@@ -114,6 +96,7 @@ GitHub & Delivery
             <h2 class="mb-3">Projects</h2>
             <!-- The grid fits one, two, or four cards per row as the screen gets wider. -->
             <div id="project-grid" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 g-lg-4"></div>
+            <!-- This blank card stays hidden until the script makes a copy for a project. -->
             <template id="project-card">
                 <div class="col">
                     <article class="card h-100 shadow-sm">
@@ -139,21 +122,66 @@ GitHub & Delivery
 
     <footer class="border-top bg-body">
         <div class="container py-3">
-            <p class="mb-0 text-body-secondary">Created by Vonn & Codex 2026</p>
+            <p class="mb-0 text-body-secondary">Created by Vonn &amp; Codex 2026</p>
         </div>
     </footer>
     <script>
         const projectGrid = document.getElementById('project-grid');
         const projectCard = document.getElementById('project-card');
+
+        // Add a title here to show another card without copying any HTML.
         const projectTitles = ['Project 1', 'Project 2', 'Project 3', 'Project 4'];
 
-        // Copy the card template for each title and add the filled-in card to the grid.
+        // Each project gets its own copy so its title won't replace the previous one.
         for (const title of projectTitles) {
             const card = projectCard.content.cloneNode(true);
             card.querySelector('.card-title').textContent = title;
             projectGrid.append(card);
         }
     </script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <!-- Bootstrap connects the small-screen menu button to the list of links. -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"
+    ></script>
 </body>
 </html>
+
+<!-- HTML & Structure
+[x] Create an index.html file using HTML5 semantic structure.
+[x] Include a navigation area, main content, at least four sections, and a footer.
+[x] Use appropriate headings (h1, h2, etc.) in a logical hierarchy.
+[x] Provide a meaningful page title and viewport meta tag.
+
+Bootstrap
+[x] Add Bootstrap to the webpage correctly.
+[x] Build a navigation bar using Bootstrap's navbar component.
+[x] Use at least one Bootstrap container.
+[x] Use Bootstrap rows and columns to create a responsive layout.
+[x] Build at least four project cards using Bootstrap card components.
+[x] Use at least two Bootstrap button styles.
+[x] Use at least three Bootstrap utility classes for spacing, colors, or alignment.
+
+Content
+[x] Write a professional introduction about Vonn (A Data Analyst).
+[x] Include at least six technical skills.
+[x] Create four project cards labeled Coming Soon.
+[x] Add GitHub, LinkedIn, and email contact methods. For now they can be placeholder links.
+[x] Distinguish current skills from technologies you're still learning.
+
+CSS & Responsive Design
+[x] Create and link a separate style.css file.
+[x] Customize at least three Bootstrap default styles.
+[x] Check the layout at desktop, tablet, and phone widths.
+[x] Ensure text is readable and there is no horizontal overflow.
+[x] Ensure links and buttons have visible hover and keyboard-focus states.
+
+GitHub & Delivery
+[ ] Create a GitHub repository for the project.
+[ ] Add a README explaining the website and technologies used.
+[ ] Commit your HTML, CSS, and any necessary assets.
+[ ] Publish the portfolio using GitHub Pages.
+[ ] Open the live URL and confirm all working links and assets load.
+
+-->
