@@ -14,6 +14,10 @@ Open `index.html` directly in a browser. To preview over HTTP, run `python -m ht
 
 Use four spaces for indentation in HTML, CSS, and JavaScript. Keep markup semantic and preserve the heading hierarchy. Use kebab-case for custom classes and element IDs, such as `skill-list` and `project-grid`, and camelCase for JavaScript variables, such as `projectTitles`. Reuse Bootstrap grid and utility classes for layout. Keep custom styles in `css/style.css` and update the project template and title list when changing the project grid. No formatter or linter is configured.
 
+For conventions not covered here, consult the relevant language guide in [Awesome Guidelines](https://github.com/Kristories/awesome-guidelines). Write short comments that explain what a block accomplishes and why in terms a beginner can understand. Avoid repeating obvious steps.
+
+When asked for a [house-style](.agents/skills/house-style/SKILL.md) pass, inspect and edit only the named files. Ask for paths if none are given. Preserve behavior and skip changes that require checking other files.
+
 ## Testing
 
 Check changed pages at phone, tablet, and desktop widths. Verify that navigation and action buttons reach their sections, the mobile menu opens and closes, and project cards render without horizontal overflow. Tab through interactive elements to check visible focus. For asset or script changes, check the browser console and network panel for errors.

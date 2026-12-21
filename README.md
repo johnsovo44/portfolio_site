@@ -27,6 +27,18 @@ An internet connection is needed to load Bootstrap 5.3.9 from jsDelivr and the G
 | Colors, typography, or keyboard focus | Update [css/style.css](css/style.css). |
 | Articles | See [articles/index.html](articles/index.html) and its scripts in [articles/](articles/). |
 
+## Contributing
+
+Follow the [repository guidelines](AGENTS.md) for formatting and naming. Write comments that help someone new to the language understand why the code works the way it does.
+
+The repository includes a [house-style skill](.agents/skills/house-style/SKILL.md) for adding beginner-friendly comments and applying language conventions. In Codex, select `$house-style` and list the files to edit. In clients that support slash shortcuts, try the following request.
+
+```text
+/house-style index.html css/style.css
+```
+
+Only the listed files are in scope. You can also follow the linked instructions manually.
+
 ## Check changes
 
 The project uses manual browser checks. At phone, tablet, and desktop widths, verify that the project grid shows one, two, and four columns respectively without horizontal scrolling. Test the navigation links, both homepage buttons, and the mobile menu. Tab through the page to check that focus stays visible. After changing scripts or assets, check the browser console and Network panel for errors.
