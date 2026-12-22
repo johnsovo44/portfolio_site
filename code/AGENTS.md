@@ -19,3 +19,15 @@ Use four spaces for indentation in HTML, CSS, and JavaScript. Keep markup semant
 For conventions not covered here, consult the relevant language guide in [Awesome Guidelines](https://github.com/Kristories/awesome-guidelines). Write short comments that explain what a block accomplishes and why in terms a beginner can understand. Avoid repeating obvious steps.
 
 When asked for a [house-style-local](../.agents/skills/house-style-local/SKILL.md) pass, inspect and edit only the named files. Ask for paths if none are given. Preserve behavior, Bootstrap CDN versions and integrity hashes, direct browser loading without a build step, and IDs used by navigation or scripts. Leave protected sections untouched. Skip and report changes that require checking other files.
+
+## Implement approved behavior
+
+Use [spec-test-local](../.agents/skills/spec-test-local/SKILL.md). Check the decision history in the [feature specification](../planning/specifications/) for approval of this revision and implementation scope. Follow the [test cycle](../testing/specification-testing.md). For an approved failing case, diagnose the cause, make the smallest relevant correction and request a focused rerun. Refactor only with passing checks and repeat them afterward. Leave agreed expectations intact. Return repeated failures or three unsuccessful attempts per case to the root reviewer with evidence.
+
+Approved specification tests and their supporting files are immutable during implementation. Fix production code only. If a test needs any change, pause affected work and present a separate proposal for renewed human approval. Never edit the approval record to match changed tests.
+
+## Response style
+
+Use caveman-style smart brevity in replies. Lead with the answer. Short sentences. Plain words. No filler. Default to fewer words. Expand when the user asks or when clarity, risks, or decisions need more detail.
+
+Default to plain English. Assume the reader has no technical background. If a term, abbreviation or phrase might be unfamiliar, end the reply with a short "Term index" that defines each one in everyday words. Omit the index when nothing needs explaining.

@@ -1,5 +1,7 @@
 # Browser test log
 
+For specification runs, include the approved revision, requirement and case IDs, attempt number, expected versus actual result, diagnosis and correction. Append each rerun separately. Keep human decisions in the feature specification. Record the root reviewer's independent integrity verdict with the approved revision, file paths and expected and actual hashes.
+
 Append a row after each run. Include the date, revision or working state, browser and width, checks performed, outcome, and any unexpected behavior. Use Pass, Fail, Blocked or Not run. A partial run covers only the steps listed.
 
 | Date | Version and environment | Checks | Result and observations |

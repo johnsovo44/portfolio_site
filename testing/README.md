@@ -6,6 +6,8 @@ During development, run only the affected checks. Before a GitHub push, use the 
 
 ## Feature tests
 
+For new or changed requirements, follow the [specification review process](specification-testing.md) before implementation or execution. Existing results do not signify human approval.
+
 - [Navigation](features/navigation.md)
 - [About and Skills](features/profile.md)
 - [Project cards](features/projects.md)

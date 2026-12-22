@@ -51,6 +51,13 @@ Only the listed files are in scope. The skill preserves pinned dependencies, pla
 
 ## Check changes
 
+Use [spec-test-local](.agents/skills/spec-test-local/SKILL.md) to draft [specification tests](testing/specification-testing.md) before implementing a feature. Review the proposed requirements and cases before approving work.
+
+```text
+$spec-test-local Draft tests for a Clear time button. Show the assumptions
+and Given–When–Then cases for review. Stop before coding or running tests.
+```
+
 Before refactoring, use [characterisation-test-local](.agents/skills/characterisation-test-local/SKILL.md) to capture the current behavior. Try this request in Codex.
 
 ```text
