@@ -21,6 +21,8 @@ If a proposed edit might violate a constraint or needs evidence from another fil
 
 ## Apply and check edits
 
+Before an edit that could affect behavior, use [characterisation-test-local](../characterisation-test-local/SKILL.md) to capture a baseline and repeat the checks afterward. Keep the original file scope. If you cannot verify a risky edit within that scope, skip it and explain why.
+
 Apply safe convention fixes such as indentation, spacing, and local naming. Preserve behavior. Compare the final changes against the identified constraints and undo any of your edits that conflict.
 
 Write short comments in the language's native syntax for someone who has never programmed. Explain the purpose of each meaningful block, what changes, and why surprising steps matter. Use familiar words and concrete examples. For example, above a template copy, write "Make a fresh card for each project so changing one title leaves the others alone." Avoid restating every line or guessing intent. Keep useful existing explanations. If the format forbids comments, explain it in the response instead.

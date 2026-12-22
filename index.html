@@ -109,6 +109,14 @@
             </template>
         </section>
 
+        <section class="rounded-3 border bg-body p-4 mb-4 mb-lg-5">
+            <h2 class="h4 mb-3">Last button press</h2>
+            <div class="d-flex flex-wrap align-items-center gap-3">
+                <button id="record-time" class="btn btn-primary" type="button">Record time</button>
+                <p id="last-press" class="mb-0" role="status">No time recorded in this browser yet.</p>
+            </div>
+        </section>
+
         <section id="contact" class="rounded-3 border bg-body p-4">
             <h2 class="h4 mb-3">Contact</h2>
             <p class="text-body-secondary">Profile links and email are placeholders.</p>
@@ -138,6 +146,35 @@
             card.querySelector('.card-title').textContent = title;
             projectGrid.append(card);
         }
+
+        const pressKey = 'vonn-portfolio:last-press';
+        const lastPress = document.getElementById('last-press');
+
+        // Show the saved moment using the visitor's local date and time.
+        function showPress(date) {
+            lastPress.textContent = `Last pressed: ${date.toLocaleString()}`;
+        }
+
+        try {
+            const savedPress = localStorage.getItem(pressKey);
+            if (savedPress && !Number.isNaN(Date.parse(savedPress))) {
+                showPress(new Date(savedPress));
+            }
+        } catch {
+            lastPress.textContent = 'Recording is available for this visit only.';
+        }
+
+        document.getElementById('record-time').addEventListener('click', () => {
+            const now = new Date();
+            showPress(now);
+
+            // Reuse the same spot in this browser so only the latest press is kept.
+            try {
+                localStorage.setItem(pressKey, now.toISOString());
+            } catch {
+                lastPress.textContent += ' (This visit only)';
+            }
+        });
     </script>
     <!-- Bootstrap connects the small-screen menu button to the list of links. -->
     <script

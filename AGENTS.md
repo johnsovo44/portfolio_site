@@ -20,7 +20,13 @@ When asked for a [house-style-local](.agents/skills/house-style-local/SKILL.md) 
 
 ## Testing
 
-Check changed pages at phone, tablet, and desktop widths. Verify that navigation and action buttons reach their sections, the mobile menu opens and closes, and project cards render without horizontal overflow. Tab through interactive elements to check visible focus. For asset or script changes, check the browser console and network panel for errors.
+During development, run only the [feature checks](tests/README.md) for the change and directly affected behavior. Add or update a test document in `tests/features/` for each new or changed feature and link it from the test index. Record actual outcomes and gaps in the [test log](tests/results.md) after each run.
+
+Before pushing to GitHub, run the [visitor checklist](tests/smoke-test.md) across phone, tablet and desktop widths. Focus on observable behavior. A full code scan or exhaustive feature suite is unnecessary.
+
+## Characterisation Testing
+
+Before refactoring existing functionality, use [characterisation-test-local](.agents/skills/characterisation-test-local/SKILL.md) to record observable behavior and repeatable steps. Repeat the checks from the same starting state after edits. Preserve behavior unless a change was requested. Report suspected bugs separately and explain intentional differences. See the [Recently Read example](docs/testing/characterisation-testing.md).
 
 ## Commits and Pull Requests
 

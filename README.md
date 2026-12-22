@@ -41,4 +41,14 @@ Only the listed files are in scope. The skill preserves pinned dependencies, pla
 
 ## Check changes
 
-The project uses manual browser checks. At phone, tablet, and desktop widths, verify that the project grid shows one, two, and four columns respectively without horizontal scrolling. Test the navigation links, both homepage buttons, and the mobile menu. Tab through the page to check that focus stays visible. After changing scripts or assets, check the browser console and Network panel for errors.
+Before refactoring, use [characterisation-test-local](.agents/skills/characterisation-test-local/SKILL.md) to capture the current behavior. Try this request in Codex.
+
+```text
+$characterisation-test-local Record a baseline for Recently Read in articles/index.html,
+articles/articles.js and articles/reading.js. Check opening, closing and reloading
+with storage available and blocked. Leave the code unchanged.
+```
+
+The [characterisation testing guide](docs/testing/characterisation-testing.md) includes the observed results and steps to repeat after a change.
+
+During development, choose the relevant [feature tests](tests/README.md). Before pushing to GitHub, walk through the [five visitor checks](tests/smoke-test.md). Save outcomes in the [test log](tests/results.md).
