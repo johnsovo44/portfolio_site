@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Fit the page to the device's screen width. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vonn's Portfolio | About, Skills, Projects, and Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap"
+        rel="stylesheet"
+    >
+    <!-- Load Bootstrap's ready-made styles for the layout, buttons, and cards. -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous"
+    >
+    <!-- Load our styles last so they can override Bootstrap defaults. -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body id="top" class="d-flex min-vh-100 flex-column bg-body-tertiary">
+    <header class="portfolio-header text-white">
+        <!-- On narrow screens, a menu button shows or hides the navigation links. -->
+        <nav
+            class="navbar navbar-expand-md border-bottom border-secondary"
+            data-bs-theme="dark"
+            aria-label="Portfolio navigation"
+        >
+            <div class="container py-2">
+                <a class="navbar-brand fw-semibold" href="#top">Vonn's Portfolio</a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#portfolio-navigation"
+                    aria-controls="portfolio-navigation"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="portfolio-navigation">
+                    <ul class="navbar-nav ms-auto gap-md-3">
+                        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container py-5">
+            <h1 class="display-4 fw-bold mb-4">Vonn's Portfolio</h1>
+            <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-primary" href="#projects">View projects</a>
+                <a class="btn btn-outline-light" href="#contact">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container flex-grow-1 py-4 py-lg-5">
+        <!-- About and Skills stack on narrow screens and sit side by side on wider screens. -->
+        <div class="row g-3 g-lg-4 mb-4 mb-lg-5">
+            <div class="col-12 col-md-6">
+                <section id="about" class="h-100 rounded-3 border bg-body p-4">
+                    <h2 class="h4 mb-3">About</h2>
+                    <p>I'm Vonn, a data analyst focused on turning raw data into clear answers. I use Python and SQL to clean and explore data, then use charts and dashboards to communicate what I find.</p>
+                    <p class="mb-0">I'm building this portfolio to share how I approach analysis, from defining a question to presenting findings.</p>
+                </section>
+            </div>
+            <div class="col-12 col-md-6">
+                <section id="skills" class="h-100 rounded-3 border bg-body p-4">
+                    <h2 class="h4 mb-3">Skills</h2>
+                    <h3 class="h6">Currently using</h3>
+                    <ul class="skill-list d-flex flex-wrap gap-2 list-unstyled mb-3">
+                        <li>Excel</li>
+                        <li>SQL</li>
+                        <li>Data cleaning</li>
+                        <li>Exploratory analysis</li>
+                        <li>Data visualization</li>
+                        <li>Dashboard design</li>
+                    </ul>
+                    <h3 class="h6">Learning</h3>
+                    <ul class="skill-list d-flex flex-wrap gap-2 list-unstyled mb-0">
+                        <li>Python (pandas)</li>
+                        <li>Power BI</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <section id="projects" class="mb-4 mb-lg-5">
+            <h2 class="mb-3">Projects</h2>
+            <!-- The grid fits one, two, or four cards per row as the screen gets wider. -->
+            <div id="project-grid" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 g-lg-4"></div>
+            <!-- This blank card stays hidden until the script makes a copy for a project. -->
+            <template id="project-card">
+                <div class="col">
+                    <article class="card h-100 shadow-sm">
+                        <div class="card-body p-4">
+                            <h3 class="card-title h5 mb-2"></h3>
+                            <p class="mb-0 text-body-secondary">Coming Soon</p>
+                        </div>
+                    </article>
+                </div>
+            </template>
+        </section>
+
+        <section class="rounded-3 border bg-body p-4 mb-4 mb-lg-5">
+            <h2 class="h4 mb-3">Last button press</h2>
+            <div class="d-flex flex-wrap align-items-center gap-3">
+                <button id="record-time" class="btn btn-primary" type="button">Record time</button>
+                <p id="last-press" class="mb-0" role="status">No time recorded in this browser yet.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="rounded-3 border bg-body p-4">
+            <h2 class="h4 mb-3">Contact</h2>
+            <p class="text-body-secondary">Profile links and email are placeholders.</p>
+            <ul class="d-flex flex-wrap gap-2 list-unstyled mb-0">
+                <li><a class="btn btn-outline-primary" href="https://github.com/">GitHub</a></li>
+                <li><a class="btn btn-outline-primary" href="https://www.linkedin.com/">LinkedIn</a></li>
+                <li><a class="btn btn-outline-primary" href="mailto:vonn@example.com">Email</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="border-top bg-body">
+        <div class="container py-3">
+            <p class="mb-0 text-body-secondary">Created by Vonn &amp; Codex 2026</p>
+        </div>
+    </footer>
+    <script>
+        const projectGrid = document.getElementById('project-grid');
+        const projectCard = document.getElementById('project-card');
+
+        // Add a title here to show another card without copying any HTML.
+        const projectTitles = ['Project 1', 'Project 2', 'Project 3', 'Project 4'];
+
+        // Each project gets its own copy so its title won't replace the previous one.
+        for (const title of projectTitles) {
+            const card = projectCard.content.cloneNode(true);
+            card.querySelector('.card-title').textContent = title;
+            projectGrid.append(card);
+        }
+
+        const pressKey = 'vonn-portfolio:last-press';
+        const lastPress = document.getElementById('last-press');
+
+        // Show the saved moment using the visitor's local date and time.
+        function showPress(date) {
+            lastPress.textContent = `Last pressed: ${date.toLocaleString()}`;
+        }
+
+        try {
+            const savedPress = localStorage.getItem(pressKey);
+            if (savedPress && !Number.isNaN(Date.parse(savedPress))) {
+                showPress(new Date(savedPress));
+            }
+        } catch {
+            lastPress.textContent = 'Recording is available for this visit only.';
+        }
+
+        document.getElementById('record-time').addEventListener('click', () => {
+            const now = new Date();
+            showPress(now);
+
+            // Reuse the same spot in this browser so only the latest press is kept.
+            try {
+                localStorage.setItem(pressKey, now.toISOString());
+            } catch {
+                lastPress.textContent += ' (This visit only)';
+            }
+        });
+    </script>
+    <!-- Bootstrap connects the small-screen menu button to the list of links. -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"
+    ></script>
+</body>
+</html>
+
+<!-- HTML & Structure
+[x] Create an index.html file using HTML5 semantic structure.
+[x] Include a navigation area, main content, at least four sections, and a footer.
+[x] Use appropriate headings (h1, h2, etc.) in a logical hierarchy.
+[x] Provide a meaningful page title and viewport meta tag.
+
+Bootstrap
+[x] Add Bootstrap to the webpage correctly.
+[x] Build a navigation bar using Bootstrap's navbar component.
+[x] Use at least one Bootstrap container.
+[x] Use Bootstrap rows and columns to create a responsive layout.
+[x] Build at least four project cards using Bootstrap card components.
+[x] Use at least two Bootstrap button styles.
+[x] Use at least three Bootstrap utility classes for spacing, colors, or alignment.
+
+Content
+[x] Write a professional introduction about Vonn (A Data Analyst).
+[x] Include at least six technical skills.
+[x] Create four project cards labeled Coming Soon.
+[x] Add GitHub, LinkedIn, and email contact methods. For now they can be placeholder links.
+[x] Distinguish current skills from technologies you're still learning.
+
+CSS & Responsive Design
+[x] Create and link a separate style.css file.
+[x] Customize at least three Bootstrap default styles.
+[x] Check the layout at desktop, tablet, and phone widths.
+[x] Ensure text is readable and there is no horizontal overflow.
+[x] Ensure links and buttons have visible hover and keyboard-focus states.
+
+GitHub & Delivery
+[ ] Create a GitHub repository for the project.
+[ ] Add a README explaining the website and technologies used.
+[ ] Commit your HTML, CSS, and any necessary assets.
+[ ] Publish the portfolio using GitHub Pages.
+[ ] Open the live URL and confirm all working links and assets load.
+
+-->

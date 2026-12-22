@@ -4,7 +4,7 @@ A characterisation test records what the software does today. Before changing th
 
 ## Example from Recently Read
 
-Open [the articles page](../../articles/index.html) directly in a fresh Chrome profile. Use the same browser and URL for both runs. Start with both stories closed. For the second column of results, use a separate fresh session where access to local storage is denied before the page loads. Keep JavaScript enabled.
+Open [the articles page](../code/articles/index.html) directly in a fresh Chrome profile. Use the same browser and URL for both runs. Start with both stories closed. For the second column of results, use a separate fresh session where access to local storage is denied before the page loads. Keep JavaScript enabled.
 
 The table records the text observed under **Recently Read** in Chrome. The blocked run simulated a browser throwing an error when the page accessed local storage.
 

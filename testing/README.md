@@ -1,6 +1,6 @@
 # Portfolio browser tests
 
-Use a fresh browser profile with JavaScript enabled and internet access. Open the [homepage](../index.html) or [articles page](../articles/index.html) directly. Keep the same URL when checking saved state.
+Use a fresh browser profile with JavaScript enabled and internet access. Open the [homepage](../code/index.html) or [articles page](../code/articles/index.html) directly. Keep the same URL when checking saved state.
 
 During development, run only the affected checks. Before a GitHub push, use the [visitor checklist](smoke-test.md). Record each run in the [test log](results.md).
 

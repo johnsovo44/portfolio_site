@@ -2,7 +2,7 @@
 
 **Goal** — Can a visitor navigate, read and use the main controls? Run once before pushing. No source scan or full feature suite is needed.
 
-Use a fresh browser profile with storage enabled. Start at the [homepage](../index.html). Record outcomes by check number in the [test log](results.md). Keep this checklist reusable.
+Use a fresh browser profile with storage enabled. Start at the [homepage](../code/index.html). Record outcomes by check number in the [test log](results.md). Keep this checklist reusable.
 
 ## Phone · 375 px
 
@@ -16,7 +16,7 @@ Use a fresh browser profile with storage enabled. Start at the [homepage](../ind
 ## Desktop · 1280 px
 
 - [ ] **4.** Check that all four cards fit in one row. Tab through the homepage controls. Focus stays visible and Enter activates the selected section link.
-- [ ] **5.** Open [Articles](../articles/index.html) directly. Open two stories, close the first and refresh. Recently Read still names the second. Use the portfolio name to return home.
+- [ ] **5.** Open [Articles](../code/articles/index.html) directly. Open two stories, close the first and refresh. Recently Read still names the second. Use the portfolio name to return home.
 
 At each width, check both pages for clipped text, unreachable controls or sideways scrolling. For script or asset changes, note loading or console errors during the same walkthrough.
 

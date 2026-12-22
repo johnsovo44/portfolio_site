@@ -1,6 +1,6 @@
 # Recently Read
 
-Open the articles page in a fresh browser profile. See the [recorded baseline](../../docs/testing/characterisation-testing.md) for exact titles.
+Open the articles page in a fresh browser profile. See the [recorded baseline](../characterisation-testing.md) for exact titles.
 
 | Step | Action | Expected result |
 | --- | --- | --- |

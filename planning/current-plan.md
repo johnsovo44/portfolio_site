@@ -3,7 +3,7 @@
 ## Implementation
 
 - Add an Articles page with the shared Bootstrap theme and responsive navigation. Link it from the homepage and provide a link back to the portfolio.
-- Keep four fictional, two-sentence articles in `articles/articles.js`. Give each article a unique ID. Preserve IDs when editing articles and assign new IDs to replacements.
+- Keep four fictional, two-sentence articles in `code/articles/articles.js`. Give each article a unique ID. Preserve IDs when editing articles and assign new IDs to replacements.
 - Render the articles as native expandable cards that start collapsed. Opening or reopening a card updates Recently Read with its title. Closing a card leaves the latest title in place.
 - Store the latest article ID in `localStorage` and resolve it against the current articles on load. Clear deleted or invalid IDs when storage is writable and display “No articles opened yet.” Continue tracking during the current page visit when storage is unavailable.
 - Show “No articles available” when the collection is empty and clear any stale reading entry.
