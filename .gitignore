@@ -1,0 +1,5 @@
+# Keep local secrets out of Git, including environment-specific files.
+.env
+.env.*
+.env-*
+.env~
